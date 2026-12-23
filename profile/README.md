@@ -16,6 +16,6 @@
 - Official website: [travelmapanimation.app](https://travelmapanimation.app/)
 - iPhone and iPad app: [Travel Animator: Mapswoop on the App Store](https://apps.apple.com/app/id6848260028)
 - Video tutorial: [How to make an animated route video](https://www.youtube.com/watch?v=2x4tNdVAOi8)
-- YouTube: [@mapswoop](https://www.youtube.com/@mapswoop) · Instagram: [@mapswoop](https://www.instagram.com/mapswoop/) · [Product Hunt](https://www.producthunt.com/products/mapswoop)
+- YouTube: [@mapswoop](https://www.youtube.com/@mapswoop) · TikTok: [@mapswoop](https://www.tiktok.com/@mapswoop) · [Product Hunt](https://www.producthunt.com/products/mapswoop)
 
 The only official Mapswoop website is **travelmapanimation.app**.
